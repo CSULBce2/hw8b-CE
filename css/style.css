@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1, h2 {
+  margin-bottom: 15px;
+}
+
+input, textarea {
+  display: block;
+  margin-bottom: 12px;
+  padding: 8px;
+  width: 260px;
+  max-width: 90%;
+}
+
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+a {
+  color: #0055aa;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
